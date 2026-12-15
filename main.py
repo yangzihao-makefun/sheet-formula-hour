@@ -1,3 +1,5 @@
+# Entry for "One Spreadsheet Formula That Saves an Hour":
+# writes the formula guide (under the 1000-character cap) to entry.txt.
 import os
 
 TEXT = """The one-formula list cleaner (Google Sheets)
@@ -28,7 +30,7 @@ Error checklist:
 - Numbers stored as text sort apart from real numbers and fake
   duplicates; format the column as numbers first.
 - Start at A2, not A1, or the header "Email" joins your list.
-- Some Excel locales want semicolons between arguments.
+- Some Excel locales want semicolons between arguments instead.
 """
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
